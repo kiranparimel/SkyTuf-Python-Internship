@@ -1,0 +1,1 @@
+print("Name:kiran parimel"+" "+"Age:19"+" "+"City:Navsari")
